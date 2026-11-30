@@ -251,16 +251,24 @@ All figures will be generated simultaneously in publication-quality vector PDF a
 If you utilize the datasets, empirical scripts, or methodology presented in this repository, please cite:
 
 ```bibtex
-@article{tunca2026fleet,
-  title     = {Technological Modernization Fails to Improve Fleet Capacity Utilization in Turkish Marine Capture Fisheries},
-  author    = {Tunca, Sezgin},
-  journal   = {ICES Journal of Marine Science},
-  year      = {2026},
-  note      = {Under review. Manuscript ID: ICESJMS-2026-474},
-  doi       = {10.5281/zenodo.23158034},
-  url       = {https://github.com/SezginTunca/turkish-fleet-modernization-capacity}
+@article{10.1093/icesjms/fsag242,
+    author = {Tunca, Sezgin},
+    title = {Technological modernization fails to improve fleet capacity utilization in Turkish marine capture fisheries},
+    journal = {ICES Journal of Marine Science},
+    volume = {83},
+    number = {12},
+    pages = {fsag242},
+    year = {2026},
+    month = {12},
+    abstract = {Addressing the persistent challenge of fleet overcapacity in marine capture fisheries, this study investigates the extent to which technological modernization influences capacity utilization and fishing performance across the commercial fleet of Türkiye between 2000 and 2024. Drawing upon administrative vessel registries and annual fisheries surveys from the five Turkish maritime basins (the Mediterranean, Aegean, Marmara, West Black Sea, and East Black Sea), the empirical analysis evaluates regional capacity utilization through nonparametric production frontiers and examines the effect of electronic equipment adoption using panel econometric models that account for regional interdependencies and capital persistence over time. The empirical findings demonstrate widespread excess harvesting capacity across all maritime regions, with national catches remaining substantially below potential output. Scale decomposition shows that most underutilization arises from structural mismatches in vessel scale rather than operational inefficiency. Crucially, the adoption of navigational and fish-finding electronics failed to improve landed catch values or capacity utilization in either the directly observed survey subpanel or the full 25-year panel. Furthermore, public vessel decommissioning programs implemented between 2012 and 2018 primarily retired small coastal craft while capital investment continued in the remaining industrial fleet; consequently, aggregate harvesting pressure remained unconstrained. Together, these results illustrate a classic technology treadmill under open-access management: individual investments in electronic gear intensify competition over finite fish stocks without expanding aggregate productivity and redistribute catches rather than enhancing fleet efficiency. Sustainable fisheries governance in the region requires binding effort controls and rights-based access regulations rather than reliance on technical modernization.},
+    issn = {1054-3139},
+    doi = {10.1093/icesjms/fsag242},
+    url = {https://doi.org/10.1093/icesjms/fsag242},
+    eprint = {https://academic.oup.com/icesjms/article-pdf/83/12/fsag242/74121319/fsag242.pdf},
 }
 ```
+
+
 
 ---
 
